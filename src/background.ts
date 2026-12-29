@@ -108,8 +108,8 @@ export class BackgroundScript {
 			id: obj.Id,
 			parentId: obj.ParentId || undefined,
 			targetUrlPatterns: obj.TargetUrlPatterns || undefined,
-			title: obj.Title,
-			type: obj.ItemType || 'normal',
+			title: obj.Title as string,
+			type: (obj.ItemType || 'normal') as 'normal',
 		}) as string;
 	}
 
